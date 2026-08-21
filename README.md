@@ -1,4 +1,6 @@
-#Aula introdução ao Node
+
+# Aula introdução ao Node:
+
 
 ## Ambiente de execução JavaScript.
 
@@ -8,13 +10,13 @@
 
 - Para testar node -v no prompt de comando.
 
-##Comandos NPM
+## Comandos NPM
 
 - Toda vez a iniciar uma aplicação em node usar npm init;
 
 - Instalar módulos, utilizar npm install 'nome modulo';
 
-## o QUE É HTTP
+## o que é HTTP
 
 - Protocolo de transferência de dados na web, com ele conseguimos criar aplicações web mais complexas.
   
