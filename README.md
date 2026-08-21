@@ -1,6 +1,5 @@
 #Aula introdução ao Node
 
-__
 ## Ambiente de execução JavaScript.
 
 - Ele é uma ferramenta leve, rápido, ecossistema grande de materiais disponíveis 
